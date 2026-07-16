@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Video Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="eyebrow">Streaming Collection</p>
+            <h1 class="logo">SANSPROJECT</h1>
+            <p class="hero-text">Nikmati koleksi video favorit dengan tampilan yang lebih modern.</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1200&h=240&q=80" alt="Banner Web" class="landscape-banner">
+    </header>
+
+    <main class="container">
+        <section class="main-video-section">
+            <iframe id="videoPlayer" src="https://www.eporner.com/embed/pslifXTIYEo/" title="Video utama" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+            <div class="video-info">
+                <h2 id="videoTitle">Judul Video Akan Muncul Di Sini</h2>
+                <span class="pill">Now Playing</span>
+            </div>
+        </section>
+
+        <aside class="playlist-section">
+            <h3>Daftar Tontonan</h3>
+            <div class="video-grid" id="videoGrid"></div>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
