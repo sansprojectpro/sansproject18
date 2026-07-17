@@ -88,6 +88,11 @@ const daftarVideo = [
         title: 'Cewe Michat Ngewe Bareng Brondong Futsal - Str8Crt',
         url: 'https://www.eporner.com/embed/26THqhqjT9A/',
         thumbnail: 'https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=300&q=80'
+    },
+    {
+        title: 'tes power',
+        url: 'https://beeg.com/-0731978011874680',
+        thumbnail: 'https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=300&q=80'
     }
 ];
 
